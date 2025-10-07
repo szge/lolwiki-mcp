@@ -1,5 +1,7 @@
 # lolwiki-mcp
 
+[![smithery badge](https://smithery.ai/badge/@szge/lolwiki-mcp)](https://smithery.ai/server/@szge/lolwiki-mcp)
+
 An MCP server built with [Smithery CLI](https://smithery.ai/docs/getting_started/quickstart_build_python)
 
 ## Prerequisites
@@ -7,6 +9,14 @@ An MCP server built with [Smithery CLI](https://smithery.ai/docs/getting_started
 - **Smithery API key**: Get yours at [smithery.ai/account/api-keys](https://smithery.ai/account/api-keys)
 
 ## Getting Started
+
+### Installing via Smithery
+
+To install lolwiki-mcp automatically via [Smithery](https://smithery.ai/server/@szge/lolwiki-mcp):
+
+```bash
+npx -y @smithery/cli install @szge/lolwiki-mcp
+```
 
 1. Run the server:
    ```bash
