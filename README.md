@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/szge-lolwiki-mcp-badge.png)](https://mseep.ai/app/szge-lolwiki-mcp)
+
 # lolwiki-mcp
 
 An MCP server built with [Smithery CLI](https://smithery.ai/docs/getting_started/quickstart_build_python)
